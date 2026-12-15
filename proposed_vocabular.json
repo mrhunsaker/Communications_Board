@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.1",
+  "title": "Proposed AAC Communication Tile Vocabulary",
+  "purpose": "Fifty candidate terms for expanding the tile set. Prioritize vocabulary based on the communicator's own routines, preferences, and communication goals.",
+  "terms": [
+    {
+      "term": "Yes",
+      "justification": "Core response for agreement, answering questions, and making choices."
+    },
+    {
+      "term": "No",
+      "justification": "Core response for refusal, boundaries, and answering questions."
+    },
+    {
+      "term": "Stop",
+      "justification": "Important safety and self-advocacy word for ending an activity or action."
+    },
+    {
+      "term": "Wait",
+      "justification": "Supports turn-taking, transitions, and communicating that something is not available yet."
+    },
+    {
+      "term": "Go",
+      "justification": "Frequent action word for starting movement or requesting to leave a place."
+    },
+    {
+      "term": "Come",
+      "justification": "Directs another person to approach or join the communicator."
+    },
+    {
+      "term": "Open",
+      "justification": "Useful for requesting access to containers, doors, packages, and activities."
+    },
+    {
+      "term": "Help Me",
+      "justification": "Direct self-advocacy phrase for requesting assistance with a difficult task."
+    },
+    {
+      "term": "I Need",
+      "justification": "Flexible starter phrase that can be paired with other words or symbols."
+    },
+    {
+      "term": "Pain",
+      "justification": "Allows the communicator to report discomfort and seek support."
+    },
+    {
+      "term": "Sick",
+      "justification": "Communicates feeling unwell and the need for care or rest."
+    },
+    {
+      "term": "Tired",
+      "justification": "Communicates fatigue and can support requests for rest or reduced demands."
+    },
+    {
+      "term": "Water",
+      "justification": "Names a common essential drink and distinguishes it from other beverages."
+    },
+    {
+      "term": "Eat",
+      "justification": "Broad action word for mealtime, hunger, and food-related communication."
+    },
+    {
+      "term": "More Time",
+      "justification": "Requests additional time before ending an activity or transition."
+    },
+    {
+      "term": "Finished",
+      "justification": "Companion to All Done for indicating completion."
+    },
+    {
+      "term": "My Turn",
+      "justification": "Supports shared play, games, and predictable turn-taking."
+    },
+    {
+      "term": "Your Turn",
+      "justification": "Helps communicate turn-taking and invite another person to participate."
+    },
+    {
+      "term": "Share",
+      "justification": "Supports cooperative play and interaction around shared materials."
+    },
+    {
+      "term": "Wait Please",
+      "justification": "Polite functional phrase for requesting a pause in an interaction or transition."
+    },
+    {
+      "term": "Music",
+      "justification": "Common leisure choice and a way to request a preferred recreational activity."
+    },
+    {
+      "term": "Walk",
+      "justification": "Concrete movement term useful for transitions, exercise, and outdoor routines."
+    },
+    {
+      "term": "Car",
+      "justification": "Recognizable object supporting transportation requests and discussions."
+    },
+    {
+      "term": "Feelings",
+      "justification": "Category concept that can introduce emotional communication and related vocabulary."
+    },
+    {
+      "term": "Scared",
+      "justification": "Identifies fear and enables requests for reassurance or support."
+    },
+    {
+      "term": "Happy",
+      "justification": "Communicates a positive emotional state and supports social connection."
+    },
+    {
+      "term": "Sad",
+      "justification": "Communicates sadness and can prompt comfort or support."
+    },
+    {
+      "term": "Angry",
+      "justification": "Names anger and supports emotional identification and regulation."
+    },
+    {
+      "term": "Frustrated",
+      "justification": "Helps communicate difficulty or distress before escalation."
+    },
+    {
+      "term": "Calm",
+      "justification": "Communicates a desired or current regulated state."
+    },
+    {
+      "term": "Hot",
+      "justification": "Reports temperature discomfort and can prompt environmental changes."
+    },
+    {
+      "term": "Cold",
+      "justification": "Reports temperature discomfort and supports requests for warmth."
+    },
+    {
+      "term": "Hurt",
+      "justification": "General way to report an injury or physical discomfort."
+    },
+    {
+      "term": "Sleep",
+      "justification": "Requests or communicates a need for sleep."
+    },
+    {
+      "term": "Food",
+      "justification": "Broad category for meals and food choices."
+    },
+    {
+      "term": "Apple",
+      "justification": "Concrete common food choice that can be requested or identified."
+    },
+    {
+      "term": "More Please",
+      "justification": "Combines requesting more with a socially useful polite form."
+    },
+    {
+      "term": "Look",
+      "justification": "Directs another person's attention to something important or interesting."
+    },
+    {
+      "term": "Listen",
+      "justification": "Supports attention to sounds, instructions, or another speaker."
+    },
+    {
+      "term": "Come Here",
+      "justification": "Useful phrase for inviting or directing someone nearby."
+    },
+    {
+      "term": "Move",
+      "justification": "Requests a person or object to change position or make space."
+    },
+    {
+      "term": "Turn On",
+      "justification": "Requests activation of a light, device, or other item."
+    },
+    {
+      "term": "Turn Off",
+      "justification": "Requests deactivation of a light, device, or other item."
+    },
+    {
+      "term": "Phone",
+      "justification": "Recognizable communication device and common activity choice."
+    },
+    {
+      "term": "Book",
+      "justification": "Common object supporting reading choices and quiet activities."
+    },
+    {
+      "term": "Outside Please",
+      "justification": "Functional request to go outdoors."
+    },
+    {
+      "term": "Inside",
+      "justification": "Communicates a request or direction to go indoors."
+    },
+    {
+      "term": "Playground",
+      "justification": "Names a common destination and play opportunity."
+    },
+    {
+      "term": "Bathroom Help",
+      "justification": "Combines toileting context with a request for assistance."
+    },
+    {
+      "term": "Finished Now",
+      "justification": "Communicates a desire to end the current activity immediately."
+    }
+  ]
+}

@@ -9,17 +9,17 @@ tile = "Drink"; // [Drink, Snack, Fidget, Bathroom, Hugs, Quiet, Tablet, Outside
 
 /* [Base] */
 show_base = true;
-base_width = 90;
-base_depth = 90;
+base_width = 94;
+base_depth = 94;
 base_thickness = 1;
 
 /* [Raised Artwork] */
-artwork_height = 1.5;
+artwork_height = .5;
 artwork_color = "black";
 
 /* [Positioning] */
 center_artwork = true;
-artwork_size = 88.9; // SVG physical size in mm
+artwork_size = 94; // SVG physical size in mm
 base_color = "white";
 
 /* [File Location] */

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.1",
+  "project_name": "AAC Communication Tiles",
+  "purpose": "Reusable generation specification for consistent, printable communication tiles and future vocabulary additions.",
+  "generation_prompt": "Generate one standalone AAC communication tile for the exact supplied vocabulary term. Use a pure white square tile with a COMPLETE, CLOSED, SOLID BLACK SQUARE BORDER on all four sides. The border is mandatory: top, bottom, left, and right edges must all be present, continuous, unbroken, straight, and meet cleanly at all four corners. Do not crop, fade, omit, round, or interrupt any part of the border. Leave a consistent white margin between the border and the label/artwork. Use solid black, high-contrast, simple friendly stick-figure line drawings or unambiguous everyday object symbols. Place the exact vocabulary label centered near the top inside the border in bold, legible rounded black lettering. Center one clear visual concept below the label. Use thick, smooth, consistent black outlines, minimal detail, and generous white space. Keep all text and artwork fully inside the border with safe margins. No color, gray, gradients, shadows, textures, decorative backgrounds, extra text, watermarks, or unrelated objects. Use neutral, non-stereotyped figures. Preserve identical border thickness, label placement, line weight, and composition across the full set. The complete square border is a required design element, not optional.",
+  "tile_geometry": {
+    "shape": "square",
+    "physical_width_mm": 94.0,
+    "physical_height_mm": 94.0,
+    "physical_size_inches": "3.5 x 3.5",
+    "border": {
+      "required": true,
+      "shape": "closed square",
+      "color": "#000000",
+      "style": "solid continuous line",
+      "all_four_sides_required": true,
+      "corners": "four connected 90-degree corners",
+      "thickness_mm": 1.0,
+      "inset_from_canvas_edge_mm": 1.5,
+      "must_be_fully_visible": true,
+      "must_not_be_cropped": true
+    },
+    "safe_margin_inside_border_mm": 4.0,
+    "label": {
+      "position": "top centered",
+      "color": "#000000",
+      "style": "bold rounded sans-serif",
+      "must_match_term_exactly": true
+    },
+    "artwork": {
+      "color": "#000000",
+      "style": "simple bold stick drawing or clear everyday symbol",
+      "concepts_per_tile": 1,
+      "must_remain_inside_border": true
+    }
+  },
+  "output_requirements": {
+    "preferred_master_format": "SVG",
+    "optional_preview_format": "PNG",
+    "one_term_per_file": true,
+    "svg_dimensions": {
+      "width": "94mm",
+      "height": "94mm",
+      "viewBox": "0 0 1000 1000"
+    },
+    "png_dimensions_pixels": [
+      1050,
+      1050
+    ],
+    "png_resolution_dpi": 300,
+    "svg_rules": [
+      "Use valid, self-contained SVG.",
+      "Draw the complete square border as an explicit closed path or rectangle with black stroke.",
+      "Ensure all four border sides are visibly continuous and fully inside the SVG viewBox.",
+      "Use vector paths for lettering and pictogram; do not rely on external fonts.",
+      "Use black (#000000) for border, label, and pictogram only.",
+      "Use white (#FFFFFF) for the tile background.",
+      "Do not embed raster images or external resources.",
+      "Keep every element within the safe area."
+    ],
+    "file_naming": "NN_Snake_Case_Term.svg",
+    "deliverables": [
+      "One individual SVG per term.",
+      "One matching PNG preview per term when requested.",
+      "A manifest JSON listing term, filename, and visual concept."
+    ]
+  },
+  "example_tiles": [
+    {
+      "term": "Hugs",
+      "filename": "01_Hugs.svg",
+      "visual_concept": "Two simple stick figures embracing."
+    },
+    {
+      "term": "Bathroom",
+      "filename": "02_Bathroom.svg",
+      "visual_concept": "A person beside a clearly recognizable toilet or bathroom symbol."
+    },
+    {
+      "term": "Fidget",
+      "filename": "03_Fidget.svg",
+      "visual_concept": "A hand squeezing or manipulating a small fidget toy."
+    },
+    {
+      "term": "Snack",
+      "filename": "04_Snack.svg",
+      "visual_concept": "A simple snack such as an apple and a snack bar."
+    },
+    {
+      "term": "Drink",
+      "filename": "05_Drink.svg",
+      "visual_concept": "A person drinking from a cup."
+    },
+    {
+      "term": "Break",
+      "filename": "06_Break.svg",
+      "visual_concept": "A person resting in a chair."
+    },
+    {
+      "term": "Help",
+      "filename": "07_Help.svg",
+      "visual_concept": "One figure helping another figure."
+    },
+    {
+      "term": "Go Home",
+      "filename": "08_Go_Home.svg",
+      "visual_concept": "A simple house with a clear doorway."
+    },
+    {
+      "term": "More",
+      "filename": "09_More.svg",
+      "visual_concept": "A clear conventional gesture or repeated objects indicating more."
+    },
+    {
+      "term": "All Done",
+      "filename": "10_All_Done.svg",
+      "visual_concept": "A person signaling completion with an unmistakable finished gesture."
+    },
+    {
+      "term": "Play",
+      "filename": "11_Play.svg",
+      "visual_concept": "A person playing with a ball or blocks."
+    },
+    {
+      "term": "Outside",
+      "filename": "12_Outside.svg",
+      "visual_concept": "A tree, sun, and simple outdoor scene."
+    },
+    {
+      "term": "Tablet",
+      "filename": "13_Tablet.svg",
+      "visual_concept": "A finger touching a tablet screen."
+    },
+    {
+      "term": "Quiet",
+      "filename": "14_Quiet.svg",
+      "visual_concept": "A calm face making a familiar quiet gesture."
+    }
+  ],
+  "workflow": [
+    "Select a term from proposed_vocabular.json or provide a new term.",
+    "Use its justification to guide the pictogram concept; do not print the justification.",
+    "Generate one tile per term using generation_prompt and tile_geometry.",
+    "Verify that the square border is complete on all four sides and all corners.",
+    "Verify the label is exact and the pictogram is clear at small size.",
+    "Export the approved tile as a standalone SVG and optional PNG.",
+    "Add approved tiles to the example_tiles manifest."
+  ],
+  "quality_control": {
+    "required_checks": [
+      "Full black square border visible on all four sides.",
+      "All four corners connect; no gaps or clipped edges.",
+      "Border thickness is consistent.",
+      "Label matches the requested vocabulary term exactly.",
+      "Only one clear communication concept appears.",
+      "All content remains within the border and safe margins.",
+      "Artwork is solid black on white with strong contrast.",
+      "SVG opens as valid vector geometry."
+    ],
+    "reject_if": [
+      "Any side of the square border is missing, broken, cropped, or faded.",
+      "A corner is disconnected.",
+      "Text or artwork touches or crosses the border.",
+      "The image includes unintended gray, color, shadow, or background decoration.",
+      "The pictogram is ambiguous or contains multiple unrelated concepts."
+    ]
+  }
+}

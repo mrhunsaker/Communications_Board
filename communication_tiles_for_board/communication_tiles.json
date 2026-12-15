@@ -1,0 +1,18 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "New set 1": {
+            "artwork_color": "black",
+            "artwork_height": "0.5",
+            "artwork_size": "94",
+            "base_color": "white",
+            "base_depth": "94",
+            "base_thickness": "1",
+            "base_width": "94",
+            "center_artwork": "true",
+            "show_base": "true",
+            "svg_folder": ".",
+            "tile": "Hugs"
+        }
+    }
+}
